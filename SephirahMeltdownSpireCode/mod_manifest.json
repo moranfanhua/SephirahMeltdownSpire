@@ -1,0 +1,13 @@
+{
+  "id": "SephirahMeltdownSpire",
+  "name": "Sephirah Meltdown Spire",
+  "author": "Cowork 3P",
+  "description": "At the start of each run, randomly triggers X out of 9 unique Sephirah meltdown effects, adding chaos and variety to every climb.",
+  "version": "0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": true,
+  "dependencies": [
+    { "id": "STS2-RitsuLib" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "malkuth.name": "Sephirah熔毁-Malkuth",
+  "malkuth.desc": "控制部核心抑制。打出手牌时改为随机打出手中的一张牌。",
+  "yesod.name": "Sephirah熔毁-Yesod",
+  "yesod.desc": "情报部核心抑制。卡牌插画，标题与描述异常。",
+  "yesod.censored": "",
+  "hod.name": "Sephirah熔毁-Hod",
+  "hod.desc": "培训部核心抑制。第一、二层战斗开始时失去1力量1敏捷，第三层起改为失去2力量2敏捷。",
+  "netzach.name": "Sephirah熔毁-Netzach",
+  "netzach.desc": "安保部核心抑制。火堆失效，改为每5场战斗胜利后随机升级一张牌，并回复15%最大生命。",
+  "tiphereth.name": "Sephirah熔毁-Tiphereth",
+  "tiphereth.desc": "中央本部核心抑制。击杀敌人时有5%概率召唤一个新的相同敌人。",
+  "gebura.name": "Sephirah熔毁-Gebura",
+  "gebura.desc": "惩戒部核心抑制。未完成",
+  "chesed.name": "Sephirah熔毁-Chesed",
+  "chesed.desc": "福利部核心抑制。敌人有25%概率造成5倍伤害。",
+  "binah.name": "Sephirah熔毁-Binah",
+  "binah.desc": "研发部核心抑制。未完成",
+  "hokma.name": "Sephirah熔毁-Hokma",
+  "hokma.desc": "记录部核心抑制。第一、二层每回合40秒后自动结束，第三层起缩短为20秒。"
+}
