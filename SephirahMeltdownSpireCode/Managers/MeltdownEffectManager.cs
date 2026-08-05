@@ -1,3 +1,5 @@
+using System;
+using System.Linq;
 using MegaCrit.Sts2.Core.Runs;
 using SephirahMeltdownSpire.SephirahMeltdownSpireCode.Abstracts;
 using SephirahMeltdownSpire.SephirahMeltdownSpireCode.Effects;

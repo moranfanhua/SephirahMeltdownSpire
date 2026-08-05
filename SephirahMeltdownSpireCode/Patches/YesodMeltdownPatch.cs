@@ -5,18 +5,18 @@ using SephirahMeltdownSpire.SephirahMeltdownSpireCode.Effects;
 
 namespace SephirahMeltdownSpire.SephirahMeltdownSpireCode.Patches;
 
-/// <summary>Yesod: Replaces the card portrait with a censored image.</summary>
+/// <summary>Yesod: Replaces the card portrait with the censored version.</summary>
 [HarmonyPatch(typeof(CardModel), nameof(CardModel.PortraitPath), MethodType.Getter)]
 public static class YesodCensorPortraitPatch
 {
-    private const string CensoredPath = "res://SephirahMeltdownSpire/Images/censored_portrait.png";
+    private const string CensoredDir = "res://SephirahMeltdownSpire/Images";
 
     [HarmonyPrefix]
-    public static bool Prefix(ref string __result)
+    public static bool Prefix(CardModel __instance, ref string __result)
     {
         if (!YesodMeltdownEffect.IsActive)
             return true;
-        __result = CensoredPath;
+        __result = $"{CensoredDir}/{__instance.Id.Entry.ToLowerInvariant()}.png";
         return false;
     }
 }

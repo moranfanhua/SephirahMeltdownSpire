@@ -9,7 +9,7 @@ namespace SephirahMeltdownSpire.SephirahMeltdownSpireCode.Patches;
 /// <summary>
 /// Hokma's Meltdown: auto-ends the player turn after a time limit.
 /// </summary>
-[HarmonyPatch(typeof(CombatManager), nameof(CombatManager.StartTurn))]
+[HarmonyPatch(typeof(CombatManager), "StartTurn")]
 public static class HokmaMeltdownPatch
 {
     /// <summary>Accessor for <see cref="CombatManager._state"/> private field.</summary>
